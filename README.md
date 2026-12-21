@@ -1,6 +1,6 @@
 # 👩🏻‍💻 Gustavo Miller
 
-**`Desenvolvedor FullStack`**
+**`Desenvolvedor Front-End`**
 
 Me chamo Gustavo Miller, tenho 21 anos e sou natural do Rio de Janeiro. Atualmente, estou cursando a faculdade de Engenharia da Computação na Celso Lisboa. Sou apaixonado por tecnologia e desenvolvo soluções digitais como aplicativos, aplicações web. Compartilho meu conhecimento com um grupo de amigos
 
@@ -75,27 +75,11 @@ Me chamo Gustavo Miller, tenho 21 anos e sou natural do Rio de Janeiro. Atualmen
 />
 <img 
     align="left" 
-    alt="SASS" 
-    title="SASS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" 
-/>
-<img 
-    align="left" 
     alt="Git" 
     title="Git"
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
 />
 
 <br/>
