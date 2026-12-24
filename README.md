@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Front-End`**
 
-Me chamo Gustavo Miller, tenho 21 anos e sou natural do Rio de Janeiro. Atualmente, estou cursando a faculdade de Engenharia da Computação na Celso Lisboa. Sou apaixonado por tecnologia e desenvolvo soluções digitais como aplicativos, aplicações web. Compartilho meu conhecimento com um grupo de amigos
+Me chamo Gustavo Miller, tenho 21 anos e sou natural do Rio de Janeiro. Atualmente, estou cursando a faculdade de Engenharia da Computação na Celso Lisboa. Sou apaixonado por tecnologia e desenvolvo soluções digitais como aplicativos, aplicações web para empresas pequenas e médias.
 
 <p align="left">
     <a href="https://github.com/Larissakich?tab=repositories&sort=stargazers">
