@@ -5,7 +5,7 @@
 Me chamo Gustavo Miller, tenho 21 anos e sou natural do Rio de Janeiro. Atualmente, estou cursando a faculdade de Engenharia da Computação na Celso Lisboa. Sou apaixonado por tecnologia e desenvolvo soluções digitais como aplicativos, aplicações web para empresas pequenas e médias.
 
 <p align="left">
-    <a href="https://github.com/Larissakich?tab=repositories&sort=stargazers">
+    <a href="https://github.com/gustavomiller00?tab=repositories&sort=stargazers">
         <img 
             alt="Total de estrelas" 
             title="Total de estrelas GitHub" 
